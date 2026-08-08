@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Where Is the Premiere Pro &amp; After Effects Media Cache? (Clear It on Mac)</title>
+<meta name="description" content="Adobe's Media Cache is shared by Premiere Pro and After Effects and grows without limit. Here's exactly where it lives on macOS and how to clear it safely to reclaim disk space." />
+<link rel="canonical" href="https://YOUR_DOMAIN/blog/premiere-after-effects-media-cache-mac.html" />
+<link rel="stylesheet" href="blog.css" />
+</head>
+<body>
+<nav><div class="wrap"><img src="../assets/icon.png" alt="" /><b>DiskStudio</b><span class="spacer"></span><a class="small" href="index.html">Guides</a></div></nav>
+
+<div class="wrap">
+<article>
+  <span class="eyebrow">Premiere Pro · After Effects</span>
+  <h1>Where is the Adobe Media Cache — and how to clear it</h1>
+  <p class="meta">Updated August 2026 · ~4 min read</p>
+
+  <p>Premiere Pro and After Effects share one <strong>Media Cache</strong>: conformed audio,
+  peak files, and accelerator files Adobe builds so your timeline scrubs smoothly. It's
+  helpful — until it silently occupies <strong>many gigabytes</strong> of your system drive.
+  Here's where it lives and how to clear it safely.</p>
+
+  <h2>Media Cache locations on macOS</h2>
+  <ul>
+    <li><strong>Media Cache Files:</strong>
+      <code>~/Library/Application Support/Adobe/Common/Media Cache Files</code></li>
+    <li><strong>Media Cache Database:</strong>
+      <code>~/Library/Application Support/Adobe/Common/Media Cache</code></li>
+  </ul>
+  <p>These are shared across Premiere and After Effects, so clearing them helps both apps.</p>
+
+  <h2>Clear it from inside the app (recommended)</h2>
+  <ol>
+    <li>Open Premiere Pro (or After Effects).</li>
+    <li>Go to <kbd>Settings / Preferences</kbd> → <kbd>Media Cache</kbd>.</li>
+    <li>Next to <em>Remove Media Cache Files</em>, click <kbd>Delete…</kbd> and choose
+      <strong>Delete unused media cache files</strong> (safe) or <em>all</em> (rebuilds on
+      next open).</li>
+    <li>Optional: enable <em>“Automatically delete cache files older than N days”</em> so it
+      never balloons again.</li>
+  </ol>
+
+  <h2>Clear it manually (apps closed)</h2>
+  <ol>
+    <li>Quit Premiere Pro and After Effects.</li>
+    <li>In Finder press <kbd>Shift-Cmd-G</kbd> and paste
+      <code>~/Library/Application Support/Adobe/Common/</code>.</li>
+    <li>Delete the contents of <code>Media Cache Files</code> and <code>Media Cache</code>.</li>
+  </ol>
+
+  <div class="callout"><b>Keep your projects.</b> Never delete <code>.prproj</code>,
+  <code>.aep</code>, Team Projects data, or your source footage. Only the
+  <em>Media Cache</em> folders are safe to empty.</div>
+
+  <div class="cta">
+    <h3>One click instead of Finder spelunking</h3>
+    <p>DiskStudio measures the Adobe Media Cache (and Resolve, Final Cut, Lightroom, Blender)
+    and clears it safely to the Trash — nothing deleted without your OK.</p>
+    <a class="btn btn-primary" href="../index.html">Get DiskStudio</a>
+  </div>
+
+  <div class="related">
+    <h4>Related guides</h4>
+    <a href="clear-davinci-resolve-cache-mac.html">How to clear DaVinci Resolve cache on Mac</a>
+    <a href="final-cut-pro-render-files-mac.html">Final Cut Pro render files &amp; Motion caches: free space safely</a>
+  </div>
+</article>
+</div>
+
+<footer><div class="wrap"><div>© 2026 DiskStudio</div><div><a href="../index.html">diskstudio.app</a></div></div></footer>
+</body>
+</html>

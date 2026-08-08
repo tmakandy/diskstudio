@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Final Cut Pro Render Files &amp; Motion Caches: Free Space Safely on Mac</title>
+<meta name="description" content="Final Cut Pro render files and Motion/Compressor caches can consume huge amounts of disk. Here's how to delete generated files safely and reclaim space on macOS." />
+<link rel="canonical" href="https://YOUR_DOMAIN/blog/final-cut-pro-render-files-mac.html" />
+<link rel="stylesheet" href="blog.css" />
+</head>
+<body>
+<nav><div class="wrap"><img src="../assets/icon.png" alt="" /><b>DiskStudio</b><span class="spacer"></span><a class="small" href="index.html">Guides</a></div></nav>
+
+<div class="wrap">
+<article>
+  <span class="eyebrow">Final Cut Pro · Motion · Compressor</span>
+  <h1>Final Cut Pro render files &amp; caches: how to free space</h1>
+  <p class="meta">Updated August 2026 · ~4 min read</p>
+
+  <p>Final Cut Pro is generous with <strong>render files</strong> and optimized/proxy media —
+  they make playback buttery, but they live inside your libraries and can dwarf your original
+  footage. Add Motion and Compressor caches and you can reclaim a lot. Here's how, safely.</p>
+
+  <h2>Where Final Cut keeps generated files</h2>
+  <p>Render files, optimized media, and proxies are stored <em>inside</em> your
+  <code>.fcpbundle</code> libraries (usually in <code>~/Movies</code>). You manage them from
+  within Final Cut rather than by hand. Motion and Compressor keep separate caches:</p>
+  <ul>
+    <li><strong>Motion:</strong> <code>~/Library/Caches/com.apple.motionapp</code></li>
+    <li><strong>Compressor:</strong> <code>~/Library/Caches/com.apple.Compressor</code></li>
+  </ul>
+
+  <h2>Delete render files from inside Final Cut (recommended)</h2>
+  <ol>
+    <li>In the Libraries sidebar, select a <strong>library</strong>, <strong>event</strong>,
+      or <strong>project</strong>.</li>
+    <li>Menu bar → <kbd>File</kbd> → <kbd>Delete Generated Library Files…</kbd>
+      (or <em>Delete Generated Event Files…</em>).</li>
+    <li>Choose <strong>Delete Render Files → All</strong>. You can also delete
+      <em>optimized</em> and <em>proxy</em> media here if you don't need them right now.</li>
+  </ol>
+  <p>Final Cut re-renders on demand, so removing render files never harms your edit.</p>
+
+  <h2>Clear Motion &amp; Compressor caches manually</h2>
+  <ol>
+    <li>Quit Motion / Compressor.</li>
+    <li>In Finder press <kbd>Shift-Cmd-G</kbd> and paste
+      <code>~/Library/Caches/com.apple.motionapp</code> (repeat for
+      <code>com.apple.Compressor</code>).</li>
+    <li>Delete the contents of the folder.</li>
+  </ol>
+
+  <div class="callout"><b>Never delete the library itself.</b> Keep your
+  <code>.fcpbundle</code> and original media. Only <em>generated</em> render/optimized/proxy
+  files and the Motion/Compressor caches are safe to remove.</div>
+
+  <div class="cta">
+    <h3>Reclaim every creative cache in one place</h3>
+    <p>DiskStudio surfaces your biggest media and clears Motion, Compressor, Resolve, and
+    Adobe caches safely — Trash-only, and it never touches your libraries or footage.</p>
+    <a class="btn btn-primary" href="../index.html">Get DiskStudio</a>
+  </div>
+
+  <div class="related">
+    <h4>Related guides</h4>
+    <a href="clear-davinci-resolve-cache-mac.html">How to clear DaVinci Resolve cache on Mac</a>
+    <a href="premiere-after-effects-media-cache-mac.html">Where is the Premiere / After Effects Media Cache — and how to clear it</a>
+  </div>
+</article>
+</div>
+
+<footer><div class="wrap"><div>© 2026 DiskStudio</div><div><a href="../index.html">diskstudio.app</a></div></div></footer>
+</body>
+</html>

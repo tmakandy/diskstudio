@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>How to Clear DaVinci Resolve Cache on Mac (Reclaim GBs Safely)</title>
+<meta name="description" content="DaVinci Resolve's render cache and optimized media can eat tens of gigabytes. Here's exactly where it lives on macOS and how to clear it safely — the manual way, and the fast way." />
+<link rel="canonical" href="https://YOUR_DOMAIN/blog/clear-davinci-resolve-cache-mac.html" />
+<link rel="stylesheet" href="blog.css" />
+</head>
+<body>
+<nav><div class="wrap"><img src="../assets/icon.png" alt="" /><b>DiskStudio</b><span class="spacer"></span><a class="small" href="index.html">Guides</a></div></nav>
+
+<div class="wrap">
+<article>
+  <span class="eyebrow">DaVinci Resolve</span>
+  <h1>How to clear DaVinci Resolve cache on Mac</h1>
+  <p class="meta">Updated August 2026 · ~4 min read</p>
+
+  <p>DaVinci Resolve is fast because it caches aggressively — render cache clips, optimized
+  media, and gallery stills. On a busy project that can quietly balloon to <strong>tens of
+  gigabytes</strong> and fill your scratch disk mid-edit. Here's where it lives and how to
+  clear it without breaking your project.</p>
+
+  <h2>Where Resolve keeps its cache on macOS</h2>
+  <p>Resolve's working files live wherever you set them, but the common defaults are:</p>
+  <ul>
+    <li><strong>Render cache &amp; optimized media:</strong> your project's <em>Cache files
+      location</em> — often <code>~/Movies/DaVinci Resolve/CacheClip</code> or a scratch
+      drive you chose.</li>
+    <li><strong>App support cache:</strong>
+      <code>~/Library/Application Support/Blackmagic Design/DaVinci Resolve/CacheClip</code></li>
+    <li><strong>Gallery stills:</strong> inside the same DaVinci Resolve support folder.</li>
+  </ul>
+  <p>To find your exact path: in Resolve open <kbd>Project Settings</kbd> →
+  <kbd>Master Settings</kbd> → <kbd>Working Folders</kbd> and read the
+  <em>Cache files location</em>.</p>
+
+  <h2>Clear it from inside Resolve (recommended)</h2>
+  <ol>
+    <li>Open your project.</li>
+    <li>Menu bar → <kbd>Playback</kbd> → <kbd>Delete Render Cache</kbd> →
+      <kbd>All</kbd> (or <em>Unused</em> to keep the current timeline's cache).</li>
+    <li>To remove optimized media: right-click clips in the Media Pool →
+      <kbd>Delete Optimized Media</kbd>.</li>
+  </ol>
+  <p>Resolve regenerates whatever it needs on the next playback, so this is safe.</p>
+
+  <h2>Clear it manually (when Resolve is closed)</h2>
+  <ol>
+    <li>Quit DaVinci Resolve.</li>
+    <li>In Finder, press <kbd>Shift-Cmd-G</kbd> and paste your cache path (e.g.
+      <code>~/Movies/DaVinci Resolve/CacheClip</code>).</li>
+    <li>Delete the contents of the <code>CacheClip</code> folder — not the folder itself.</li>
+  </ol>
+
+  <div class="callout"><b>Don't delete your project.</b> Never remove <code>.drp</code>
+  files, the <em>Blackmagic Design/DaVinci Resolve</em> database folders, or your original
+  media. Only cache/optimized-media folders are safe to clear.</div>
+
+  <div class="cta">
+    <h3>Skip the digging — DiskStudio does it for you</h3>
+    <p>DiskStudio finds your Resolve cache (and Premiere, After Effects, Final Cut,
+    Lightroom, Blender) and clears it in a click — Trash-only and reversible, never touching
+    your project files.</p>
+    <a class="btn btn-primary" href="../index.html">Get DiskStudio</a>
+  </div>
+
+  <div class="related">
+    <h4>Related guides</h4>
+    <a href="premiere-after-effects-media-cache-mac.html">Where is the Premiere / After Effects Media Cache — and how to clear it</a>
+    <a href="final-cut-pro-render-files-mac.html">Final Cut Pro render files &amp; Motion caches: free space safely</a>
+  </div>
+</article>
+</div>
+
+<footer><div class="wrap"><div>© 2026 DiskStudio</div><div><a href="../index.html">diskstudio.app</a></div></div></footer>
+</body>
+</html>
